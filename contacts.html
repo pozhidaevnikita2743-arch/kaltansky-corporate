@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Контакты — Калтанский угольный разрез</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="top-bar"><div class="container"><address>📍 ул. Шахтёров, 1, г. Осинники, Кемеровская обл., 652811</address><div style="display:flex;gap:16px;"><a href="tel:+738471411001">+7 (38471) 4-11-01</a><a href="mailto:info@kaltansky.kru.ru">info@kaltansky.kru.ru</a></div></div></div>
+<header><div class="container"><div class="header-inner">
+  <a href="index.html" class="logo"><div class="logo-emblem">КУР</div><div class="logo-text"><div class="logo-name">Калтанский угольный разрез</div><div class="logo-sub">АО «УК «Кузбассразрезуголь»»</div></div></a>
+  <nav id="main-nav"><ul>
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="about.html">О компании</a></li>
+    <li><a href="production.html">Производство</a></li>
+    <li><a href="ecology.html">Экология</a></li>
+    <li><a href="news.html">Новости</a></li>
+    <li><a href="contacts.html" class="active">Контакты</a></li>
+    <li><a href="career.html">Карьера</a></li>
+  </ul></nav>
+  <button id="burger"><span></span><span></span><span></span></button>
+</div></div></header>
+
+<div class="breadcrumb"><div class="container"><a href="index.html">Главная</a><span>›</span><span>Контакты</span></div></div>
+<div class="page-hero"><div class="container"><h1>Контакты</h1></div></div>
+
+<section style="background:#fff;">
+  <div class="container">
+    <div class="contacts-grid">
+      <div>
+        <div class="map-placeholder">
+          🗺️ Карта — г. Осинники, Кемеровская область<br>
+          <small style="display:block;margin-top:8px;color:#aaa;">Координаты: 53.5972° N, 87.3425° E</small>
+        </div>
+        <div class="contact-info-block">
+          <h4>Адрес</h4>
+          <p>652811, Кемеровская область, г. Осинники, ул. Шахтёров, д. 1</p>
+        </div>
+        <div class="contact-info-block">
+          <h4>Телефон приёмной</h4>
+          <p><a href="tel:+73847141101">+7 (38471) 4-11-01</a></p>
+        </div>
+        <div class="contact-info-block">
+          <h4>Отдел кадров</h4>
+          <p><a href="tel:+738471411520">+7 (38471) 4-11-52</a></p>
+        </div>
+        <div class="contact-info-block">
+          <h4>E-mail</h4>
+          <p><a href="mailto:info@kaltansky.kru.ru">info@kaltansky.kru.ru</a></p>
+        </div>
+        <div class="contact-info-block">
+          <h4>Режим работы</h4>
+          <p>Пн–Пт: 8:00–17:00 (перерыв 12:00–13:00)<br>Сб, Вс: выходные дни</p>
+        </div>
+        <div class="contact-info-block">
+          <h4>Головной офис АО «УК «КРУ»»</h4>
+          <p>г. Кемерово, просп. Советский, 60<br><a href="tel:+73842587100">+7 (3842) 58-71-00</a><br><a href="https://www.kru.ru" target="_blank">www.kru.ru</a></p>
+        </div>
+      </div>
+      <div>
+        <h2 class="section-title">Обратная связь</h2>
+        <p style="color:#666;margin-bottom:24px;">Оставьте сообщение — мы ответим в течение рабочего дня.</p>
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <input type="text" placeholder="Ваше имя *" required>
+          <input type="email" placeholder="E-mail *" required>
+          <input type="tel" placeholder="Телефон">
+          <select>
+            <option value="">Тема обращения</option>
+            <option>Коммерческое предложение</option>
+            <option>Вопросы трудоустройства</option>
+            <option>Экологические вопросы</option>
+            <option>Общий вопрос</option>
+          </select>
+          <textarea placeholder="Ваше сообщение *" required></textarea>
+          <button type="submit" class="btn-primary" id="submitBtn">Отправить сообщение</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="container"><div class="footer-grid">
+  <div><div class="footer-logo">Калтанский угольный разрез</div><address><div>ул. Шахтёров, 1, г. Осинники, 652811</div><div><a href="tel:+738471411001">+7 (38471) 4-11-01</a></div><div><a href="mailto:info@kaltansky.kru.ru">info@kaltansky.kru.ru</a></div></address></div>
+  <div><h4>Навигация</h4><ul class="footer-nav"><li><a href="index.html">Главная</a></li><li><a href="about.html">О компании</a></li><li><a href="production.html">Производство</a></li><li><a href="ecology.html">Экология</a></li></ul></div>
+  <div><h4>&nbsp;</h4><ul class="footer-nav"><li><a href="news.html">Новости</a></li><li><a href="contacts.html">Контакты</a></li><li><a href="career.html">Карьера</a></li></ul></div>
+</div></div>
+<div class="footer-bottom"><div class="container">© 2025 Калтанский угольный разрез — Филиал АО «УК «Кузбассразрезуголь»»</div></div></footer>
+
+<script src="js/main.js"></script>
+<script>
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = document.getElementById('submitBtn');
+  btn.textContent = '✓ Сообщение отправлено!';
+  btn.disabled = true;
+  btn.style.background = '#2A7A2A';
+  setTimeout(() => { btn.textContent = 'Отправить сообщение'; btn.disabled = false; btn.style.background = ''; e.target.reset(); }, 4000);
+}
+</script>
+</body>
+</html>

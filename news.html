@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Новости — Калтанский угольный разрез</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="top-bar"><div class="container"><address>📍 ул. Шахтёров, 1, г. Осинники, Кемеровская обл., 652811</address><div style="display:flex;gap:16px;"><a href="tel:+738471411001">+7 (38471) 4-11-01</a><a href="mailto:info@kaltansky.kru.ru">info@kaltansky.kru.ru</a></div></div></div>
+<header><div class="container"><div class="header-inner">
+  <a href="index.html" class="logo"><div class="logo-emblem">КУР</div><div class="logo-text"><div class="logo-name">Калтанский угольный разрез</div><div class="logo-sub">АО «УК «Кузбассразрезуголь»»</div></div></a>
+  <nav id="main-nav"><ul>
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="about.html">О компании</a></li>
+    <li><a href="production.html">Производство</a></li>
+    <li><a href="ecology.html">Экология</a></li>
+    <li><a href="news.html" class="active">Новости</a></li>
+    <li><a href="contacts.html">Контакты</a></li>
+    <li><a href="career.html">Карьера</a></li>
+  </ul></nav>
+  <button id="burger"><span></span><span></span><span></span></button>
+</div></div></header>
+
+<div class="breadcrumb"><div class="container"><a href="index.html">Главная</a><span>›</span><span>Новости</span></div></div>
+<div class="page-hero"><div class="container"><h1>Новости</h1></div></div>
+
+<section style="background:#F5F6F8;">
+  <div class="container">
+    <div class="news-filters">
+      <button class="filter-btn active" onclick="filterNews('all',this)">Все</button>
+      <button class="filter-btn" onclick="filterNews('prod',this)">Производство</button>
+      <button class="filter-btn" onclick="filterNews('eco',this)">Экология</button>
+      <button class="filter-btn" onclick="filterNews('social',this)">Социальная ответственность</button>
+    </div>
+    <div class="news-full-grid" id="newsGrid">
+
+      <div class="news-card-full" data-cat="prod">
+        <div class="news-img">⛏️</div>
+        <div class="news-body">
+          <div class="news-cat">Производство</div>
+          <div class="news-date">15 марта 2025</div>
+          <h3>Рекордный объём добычи в 2024 году</h3>
+          <p>Калтанский угольный разрез установил новый производственный рекорд — добыто свыше 6,5 млн тонн угля за 2024 год. Это на 4,8% больше показателя предыдущего года.</p>
+        </div>
+      </div>
+
+      <div class="news-card-full" data-cat="prod">
+        <div class="news-img">🚛</div>
+        <div class="news-body">
+          <div class="news-cat">Производство</div>
+          <div class="news-date">28 февраля 2025</div>
+          <h3>Новое горнотранспортное оборудование</h3>
+          <p>В эксплуатацию введены два новых экскаватора ЭКГ-20 и четыре карьерных самосвала БЕЛАЗ-75306 грузоподъёмностью 220 тонн. Инвестиции составили 1,4 млрд руб.</p>
+        </div>
+      </div>
+
+      <div class="news-card-full" data-cat="eco">
+        <div class="news-img">🌿</div>
+        <div class="news-body">
+          <div class="news-cat">Экология</div>
+          <div class="news-date">10 февраля 2025</div>
+          <h3>Подтверждён сертификат ISO 14001</h3>
+          <p>По итогам ресертификационного аудита подтверждено соответствие системы экологического менеджмента требованиям ISO 14001:2015.</p>
+        </div>
+      </div>
+
+      <div class="news-card-full" data-cat="social">
+        <div class="news-img">🏅</div>
+        <div class="news-body">
+          <div class="news-cat">Социальная ответственность</div>
+          <div class="news-date">25 августа 2024</div>
+          <h3>День шахтёра — 2024</h3>
+          <p>Более 300 работников предприятия отмечены наградами и почётными грамотами в профессиональный праздник. Проведён торжественный концерт и спортивные соревнования.</p>
+        </div>
+      </div>
+
+      <div class="news-card-full" data-cat="eco">
+        <div class="news-img">🌳</div>
+        <div class="news-body">
+          <div class="news-cat">Экология</div>
+          <div class="news-date">12 июня 2024</div>
+          <h3>Высадка 50 000 деревьев</h3>
+          <p>В рамках программы рекультивации на восстановленных участках карьерного поля высажено 50 000 саженцев сосны и берёзы. Общая площадь — 65 га.</p>
+        </div>
+      </div>
+
+      <div class="news-card-full" data-cat="prod">
+        <div class="news-img">🏭</div>
+        <div class="news-body">
+          <div class="news-cat">Производство</div>
+          <div class="news-date">3 апреля 2024</div>
+          <h3>Модернизация углепогрузочного комплекса</h3>
+          <p>Завершена модернизация углепогрузочного комплекса на станции Малиновка. Производительность увеличена до 6 000 тонн/час. Инвестиции — 450 млн руб.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer><div class="container"><div class="footer-grid">
+  <div><div class="footer-logo">Калтанский угольный разрез</div><address><div>ул. Шахтёров, 1, г. Осинники, 652811</div><div><a href="tel:+738471411001">+7 (38471) 4-11-01</a></div><div><a href="mailto:info@kaltansky.kru.ru">info@kaltansky.kru.ru</a></div></address></div>
+  <div><h4>Навигация</h4><ul class="footer-nav"><li><a href="index.html">Главная</a></li><li><a href="about.html">О компании</a></li><li><a href="production.html">Производство</a></li><li><a href="ecology.html">Экология</a></li></ul></div>
+  <div><h4>&nbsp;</h4><ul class="footer-nav"><li><a href="news.html">Новости</a></li><li><a href="contacts.html">Контакты</a></li><li><a href="career.html">Карьера</a></li></ul></div>
+</div></div>
+<div class="footer-bottom"><div class="container">© 2025 Калтанский угольный разрез — Филиал АО «УК «Кузбассразрезуголь»»</div></div></footer>
+
+<script src="js/main.js"></script>
+<script>
+function filterNews(cat, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.news-card-full').forEach(card => {
+    card.style.display = (cat === 'all' || card.dataset.cat === cat) ? 'block' : 'none';
+  });
+}
+</script>
+</body>
+</html>
